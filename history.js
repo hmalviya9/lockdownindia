@@ -1610,4 +1610,6 @@ window.HISTORY = [
 {"ts":"2026-12-08T02:02:55Z","prob":44,"band":"ORANGE","method":"automated_rss_market_scrape","note":"raw 55/125; brent=115.68; refinery_attack=false"}
 ,
 {"ts":"2026-12-08T18:31:03Z","prob":44,"band":"ORANGE","method":"automated_rss_market_scrape","note":"raw 55/125; brent=118.38; refinery_attack=false"}
+,
+{"ts":"2026-12-09T11:26:53Z","prob":48,"band":"ORANGE","method":"automated_rss_market_scrape","note":"raw 60/125; brent=144.99; refinery_attack=false"}
 ];

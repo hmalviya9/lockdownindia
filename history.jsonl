@@ -834,3 +834,4 @@
 {"ts":"2026-12-22T14:04:38Z","prob":30,"band":"YELLOW","method":"automated_rss_market_scrape","note":"raw 38/125; brent=107.46; refinery_attack=false"}
 {"ts":"2026-12-22T23:09:42Z","prob":37,"band":"ORANGE","method":"automated_rss_market_scrape","note":"raw 47/125; brent=75.31; refinery_attack=false"}
 {"ts":"2026-12-23T06:03:05Z","prob":49,"band":"ORANGE","method":"automated_rss_market_scrape","note":"raw 62/125; brent=161.51; refinery_attack=false"}
+{"ts":"2026-12-23T13:52:05Z","prob":37,"band":"ORANGE","method":"automated_rss_market_scrape","note":"raw 47/125; brent=61.51; refinery_attack=false"}
